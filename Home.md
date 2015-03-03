@@ -10,3 +10,8 @@ This software does'nt have alot of features yet, But we are working on getting a
 
 ## Is This software free?
 Yes! This software is absulotly for free! You also not need to put credit for the software for creating the pages but it woul'd be nice if you will :)
+
+## Is this wiki up to date?
+The wiki is for:
+* PageMaker version Alpha 3.0.0 - build 13
+* PM-API version 1.0.0
