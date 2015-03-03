@@ -1,4 +1,4 @@
-# API For Developers
+# How can developers use the API?
 
 One great feature about the page maker is the built in API, Developers can to create packages and add some classes and types for the software.
 
@@ -10,8 +10,16 @@ After it you need to write in this (NOTICE: You must put these in difrent lines,
 `</INFO>`<br>
 `<FINISH>`
 
-**`<INFO>` and `</INFO>`**<br>
+## `<INFO>` and `</INFO>`
 Between these two you put all the info.<br> >
 Methods you can to use:<br>
  - `main=[NAME].css` - If you want to add classes you must to add this at the top! You also have to add a special CSS area(look down for more info)<br>
  - `class=[CLASS_NAME]` - The name must be the same as the one in the CSS file. **Remember**! The name of the class is the same as the user will see!
+ - `type=[DESPLAY_NAME];[HTML]` - This uses to add types(blocks of code), **NOTICE!** beacuse of some problems you will have to replace the '=' in the html code to ':' so `<a href="#">` will turn to `<a href:"#">`.
+
+## Getting input from the user
+This Will only work on types! not classes!<br>
+There are 3 ID codes which when the software generate the files they will be replaces by the software:<br>
+ - `0000` - This will replace the number with the text input
+ - `0001` - This will replace the number with `class="[CLASS]"`.<br> **Notice:** when using this number you don't need to write `class="0001"`, it will do it for you so there won't be a must for a class. 
+ - `0002` - This will replace the number with a link. When the user click 'Edit' than, if there is a 0002 in the file it will replace it with the link the user gave
