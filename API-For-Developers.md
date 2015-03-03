@@ -23,3 +23,16 @@ There are 3 ID codes which when the software generate the files they will be rep
  - `0000` - This will replace the number with the text input
  - `0001` - This will replace the number with `class="[CLASS]"`.<br> **Notice:** when using this number you don't need to write `class="0001"`, it will do it for you so there won't be a must for a class. 
  - `0002` - This will replace the number with a link. When the user click 'Edit' than, if there is a 0002 in the file it will replace it with the link the user gave
+
+## `<CSS>` and `</CSS>`
+Between these you just "dump" your CSS code like this:<br>
+`<CSS>`<br>
+`[CODE HERE]`<br>
+`</CSS>`
+It supports all the CSS including CSS 3!
+
+## Example for a package
+In here you can to get Example of what a package looks like
+
+## comments
+To set a comment you just put '#' on the start of the line.
