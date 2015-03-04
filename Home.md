@@ -13,5 +13,5 @@ Yes! This software is absulotly for free! You also not need to put credit for th
 
 ## Is this wiki up to date?
 The wiki is for:
-* PageMaker version Alpha 3.0.0 - build 13
+* PageMaker version Alpha 3.0.0
 * PM-API version 1.0.0
