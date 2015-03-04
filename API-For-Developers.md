@@ -37,3 +37,8 @@ Example for adding a type: [exampleType.package](https://github.com/Itay2805/Pag
 
 ## comments
 To set a comment you just put '#' on the start of the line.
+
+## Command Line
+To run the program in a command line you have to create a new text file, than you will want to write this: <br>
+`java -jar PageMaker-3.0.0.jar`<br>
+Than save the file as `Run.cmd` (**Note!** You must to put it in the same folder as the 'jar' file)
