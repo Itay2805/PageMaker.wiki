@@ -32,7 +32,7 @@ Between these you just "dump" your CSS code like this:<br>
 It supports all the CSS including CSS 3!
 
 ## Example for a package
-Example for adding a class: [exampleClass.package](https://github.com/Itay2805/PageMaker/blob/master/resources/packages/exampleClass.package)
+Example for adding a class: [exampleClass.package](https://github.com/Itay2805/PageMaker/blob/master/resources/packages/exampleClass.package)<br>
 Example for adding a type: [exampleType.package](https://github.com/Itay2805/PageMaker/blob/master/resources/packages/exampleType.package)
 
 ## comments
