@@ -32,7 +32,8 @@ Between these you just "dump" your CSS code like this:<br>
 It supports all the CSS including CSS 3!
 
 ## Example for a package
-In here you can to get Example of what a package looks like: [example.package](https://github.com/Itay2805/PageMaker/blob/master/resources/packages/example.package)
+Example for adding a class: [exampleClass.package](https://github.com/Itay2805/PageMaker/blob/master/resources/packages/exampleClass.package)
+Example for adding a type: [exampleType.package](https://github.com/Itay2805/PageMaker/blob/master/resources/packages/exampleType.package)
 
 ## comments
 To set a comment you just put '#' on the start of the line.
