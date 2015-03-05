@@ -1,10 +1,10 @@
 # How can developers use the API?
 
-One great feature about the page maker is the built in API, Developers can to create packages and add some classes and types for the software.
+One great feature about the page maker is the built in API, Developers can create packages and add some classes and types for the software.
 
 ## Basic setup
 To start you need to make a new text file, **But** Make sure to change the extension to '.package'
-After it you need to write in this (NOTICE: You must put these in difrent lines, else it won't work):
+After it you need to write in this (NOTICE: You must put these in different lines, else it won't work):
 <br>
 `<INFO>`<br>
 `</INFO>`<br>
@@ -12,10 +12,10 @@ After it you need to write in this (NOTICE: You must put these in difrent lines,
 
 ## `<INFO>` and `</INFO>`
 Between these two you put all the info.<br> >
-Methods you can to use:<br>
- - `main=[NAME].css` - If you want to add classes you must to add this at the top! You also have to add a special CSS area(look down for more info)<br>
+Fields you can use:<br>
+ - `main=[NAME].css` - If you want to add classes you must add this at the top! You also have to add a special CSS area(look down for more info)<br>
  - `class=[CLASS_NAME]` - The name must be the same as the one in the CSS file. **Remember**! The name of the class is the same as the user will see!
- - `type=[DESPLAY_NAME];[HTML]` - This uses to add types(blocks of code), **NOTICE!** beacuse of some problems you will have to replace the '=' in the html code to ':' so `<a href="#">` will turn to `<a href:"#">`.
+ - `type=[DISPLAY_NAME];[HTML]` - This uses to add types(blocks of code), **NOTICE!** beacuse of some problems you will have to replace the '=' in the html code to ':' so `<a href="#">` will turn to `<a href:"#">`.
 
 ## Getting input from the user
 This Will only work on types! not classes!<br>
